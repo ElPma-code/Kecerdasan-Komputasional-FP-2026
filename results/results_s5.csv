@@ -1,0 +1,3 @@
+scenario,experiment_id,system,method,data,n,coverage,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,ci_low,ci_high,flip_rate,mean_abs_delta_index,owner,notes
+S5,S5-crisp-noise_gaussian,crisp,-,noise,287,,1.0,,,,,,,0.15104529616724738,3.7761324041811846,Aira,gaussian; 20 perturbasi D12 seed 42; pct_spike_ge20=0.1510; PROVISIONAL (replika D2 in-memory; real_qc.csv dari S2 belum ada)
+S5,S5-crisp-noise_uniform_do,crisp,-,noise,287,,1.0,,,,,,,0.15104529616724738,3.7761324041811846,Aira,uniform_do; 20 perturbasi D12 seed 42; pct_spike_ge20=0.1510; PROVISIONAL (replika D2 in-memory; real_qc.csv dari S2 belum ada)
