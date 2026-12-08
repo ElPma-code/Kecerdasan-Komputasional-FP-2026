@@ -1,0 +1,6 @@
+,jumlah,persen,target D2,sesi
+ok,287,28.9,287,6
+imputed,0,0.0,0,0
+sal_missing,554,55.7,554,12
+rejected_implausible,153,15.4,153,8
+rejected_stuck,0,0.0,0,0
