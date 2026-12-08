@@ -61,10 +61,12 @@ def class_from_index(index, cuts: Sequence[float] = CUTS) -> np.ndarray:
     """D7: indeks kontinu -> label kelas. <25 VB | 25-50 Bad | 50-75 Medium | >=75 Good."""
     idx = np.asarray(index, dtype=float)
     lo, mid, hi = cuts
-    out = np.full(idx.shape, CL[0], dtype=object)
-    out[(idx >= lo) & (idx < mid)] = CL[1]
-    out[(idx >= mid) & (idx < hi)] = CL[2]
-    out[idx >= hi] = CL[3]
+    fin = np.isfinite(idx)
+    out = np.full(idx.shape, "NoOutput", dtype=object)   # D7: sum alpha = 0 -> NoOutput
+    out[fin] = CL[0]
+    out[fin & (idx >= lo) & (idx < mid)] = CL[1]
+    out[fin & (idx >= mid) & (idx < hi)] = CL[2]
+    out[fin & (idx >= hi)] = CL[3]
     return out
 
 
@@ -154,11 +156,28 @@ def flip_rate(
         "n_perturb": int(pc.shape[0]),
         "n": int(pc.shape[1]),
     }
+    # flip rate terkondisi: hanya baris yang PUNYA output tanpa noise (coverage bisa < 1,
+    # mis. FIS paper 18% -> membandingkan flip rate mentah akan menyesatkan)
+    if index_base is not None:
+        fin = np.isfinite(np.asarray(index_base, float))
+        res["n_covered"] = int(fin.sum())
+        res["flip_rate_covered"] = float(flipped[:, fin].mean()) if fin.any() else np.nan
+    else:
+        res["n_covered"] = int(len(bc))
+        res["flip_rate_covered"] = res["flip_rate"]
+
     if index_base is not None and index_pert is not None:
-        d = np.abs(np.asarray(index_pert, float) - np.asarray(index_base, float)[None, :])
-        res["mean_abs_delta_index"] = float(d.mean())
-        res["pct_spike_ge20"] = float((d >= spike).mean())
-        res["per_record_mean_abs_delta"] = d.mean(axis=0)
+        ib = np.asarray(index_base, float)
+        ip = np.asarray(index_pert, float)
+        ok = np.isfinite(ib)[None, :] & np.isfinite(ip)          # abaikan pasangan NaN (NoOutput)
+        d = np.where(ok, np.abs(ip - ib[None, :]), np.nan)
+        import warnings
+        with np.errstate(invalid="ignore"), warnings.catch_warnings():
+            warnings.simplefilter("ignore", category=RuntimeWarning)
+            res["mean_abs_delta_index"] = float(np.nanmean(d)) if ok.any() else np.nan
+            res["pct_spike_ge20"] = float(np.nanmean((d >= spike).astype(float))) if ok.any() else np.nan
+            res["per_record_mean_abs_delta"] = np.nanmean(d, axis=0)
+        res["n_pairs_finite"] = int(ok.sum())
     return res
 
 
@@ -191,6 +210,9 @@ def robustness_report(
     out["index_pert"] = idx_pert          # disimpan untuk sensitivitas cut point (S5 butir 4)
     out["class_base"] = base_cls
     out["class_pert"] = pert_cls
+    out["coverage"] = float(np.mean(np.isfinite(idx_base)))      # D7: NoOutput dilaporkan terpisah
+    out["coverage_pert"] = float(np.mean(np.isfinite(idx_pert)))
+    out["n_nooutput"] = int(np.sum(~np.isfinite(idx_base)))
     return out
 
 
@@ -247,7 +269,7 @@ def sweep(
     rows = []
     for m in mults:
         rep = robustness_report(make_predict(m), X, **kwargs)
-        row = {"mult": float(m), "flip_rate": rep["flip_rate"],
+        row = {"mult": float(m), "coverage": rep.get("coverage", np.nan), "flip_rate": rep["flip_rate_covered"],
                "mean_abs_delta_index": rep.get("mean_abs_delta_index", np.nan),
                "pct_spike_ge20": rep.get("pct_spike_ge20", np.nan)}
         if label_std is not None:
@@ -267,8 +289,12 @@ def flip_rate_at_cuts(rep: dict, cuts: Sequence[float] = CUTS) -> float:
     kelas (12,5/37,5/62,5/87,5) sehingga pergeseran +-5 hanya berpengaruh bila titik tengah
     itu melewati cut point baru — keterbatasan yang disebut di laporan.
     """
-    bc = class_from_index(rep["index_base"], cuts)
-    pc = class_from_index(rep["index_pert"], cuts)
+    ib = np.asarray(rep["index_base"], float)
+    fin = np.isfinite(ib)                       # terkondisi coverage: NoOutput tidak ikut dihitung
+    if not fin.any():
+        return np.nan
+    bc = class_from_index(ib[fin], cuts)
+    pc = class_from_index(np.asarray(rep["index_pert"], float)[:, fin], cuts)
     return float(np.mean(pc != bc[None, :]))
 
 

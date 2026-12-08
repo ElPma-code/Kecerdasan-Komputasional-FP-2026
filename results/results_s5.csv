@@ -1,3 +1,73 @@
 scenario,experiment_id,system,method,data,n,coverage,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,ci_low,ci_high,flip_rate,mean_abs_delta_index,owner,notes
-S5,S5-crisp-noise_gaussian,crisp,-,noise,287,,1.0,,,,,,,0.15104529616724738,3.7761324041811846,Aira,gaussian; 20 perturbasi D12 seed 42; pct_spike_ge20=0.1510; PROVISIONAL (replika D2 in-memory; real_qc.csv dari S2 belum ada)
-S5,S5-crisp-noise_uniform_do,crisp,-,noise,287,,1.0,,,,,,,0.15104529616724738,3.7761324041811846,Aira,uniform_do; 20 perturbasi D12 seed 42; pct_spike_ge20=0.1510; PROVISIONAL (replika D2 in-memory; real_qc.csv dari S2 belum ada)
+S5,S5-crisp-noise_gaussian,crisp,-,noise,287,1.0,1.0,,,,,1.0,1.0,0.15104529616724738,3.7761324041811846,Aira,"gaussian; 20 perturbasi D12 seed 42; pct_spike_ge20=0.1510; n_nooutput=0; flip_rate_mentah=0.1510; real_qc (resmi, S2)"
+S5,S5-fixed_fis-mamdani-noise_gaussian,fixed_fis-mamdani,mamdani,noise,287,1.0,0.9686411149825784,,,,,0.945732919628871,1.0,0.14721254355400698,3.4810883448616337,Aira,"gaussian; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0021; n_nooutput=0; flip_rate_mentah=0.1472; real_qc (resmi, S2)"
+S5,S5-fixed_fis-sugeno-noise_gaussian,fixed_fis-sugeno,sugeno,noise,287,1.0,0.8989547038327527,,,,,0.805699481865285,0.9872651524255899,0.12055749128919861,3.2441988304845477,Aira,"gaussian; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0017; n_nooutput=0; flip_rate_mentah=0.1206; real_qc (resmi, S2)"
+S5,S5-fixed_fis-tsukamoto-noise_gaussian,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,0.8885017421602788,,,,,0.7823834196891192,0.989247311827957,0.10540069686411149,3.860562337819744,Aira,"gaussian; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0023; n_nooutput=0; flip_rate_mentah=0.1054; real_qc (resmi, S2)"
+S5,S5-paper_fis-mamdani-noise_gaussian,paper_fis-mamdani,mamdani,noise,287,0.18118466898954705,0.0975609756097561,,,,,0.025423728813559324,0.36904761904761907,0.10288461538461538,2.367559903730642,Aira,"gaussian; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0035; n_nooutput=235; flip_rate_mentah=0.0444; real_qc (resmi, S2)"
+S5,S5-paper_fis-sugeno-noise_gaussian,paper_fis-sugeno,sugeno,noise,287,0.18118466898954705,0.0975609756097561,,,,,0.025423728813559324,0.36904761904761907,0.11346153846153846,2.4478856239317213,Aira,"gaussian; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0023; n_nooutput=235; flip_rate_mentah=0.0463; real_qc (resmi, S2)"
+S5,S5-paper_fis-tsukamoto-noise_gaussian,paper_fis-tsukamoto,tsukamoto,noise,287,0.18118466898954705,0.0975609756097561,,,,,0.025423728813559324,0.36904761904761907,0.12980769230769232,2.635212490817372,Aira,"gaussian; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0000; n_nooutput=235; flip_rate_mentah=0.0493; real_qc (resmi, S2)"
+S5,S5-crisp-noise_uniform_do,crisp,-,noise,287,1.0,1.0,,,,,1.0,1.0,0.15104529616724738,3.7761324041811846,Aira,"uniform_do; 20 perturbasi D12 seed 42; pct_spike_ge20=0.1510; n_nooutput=0; flip_rate_mentah=0.1510; real_qc (resmi, S2)"
+S5,S5-fixed_fis-mamdani-noise_uniform_do,fixed_fis-mamdani,mamdani,noise,287,1.0,0.9686411149825784,,,,,0.945732919628871,1.0,0.1475609756097561,3.499458001222268,Aira,"uniform_do; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0023; n_nooutput=0; flip_rate_mentah=0.1476; real_qc (resmi, S2)"
+S5,S5-fixed_fis-sugeno-noise_uniform_do,fixed_fis-sugeno,sugeno,noise,287,1.0,0.8989547038327527,,,,,0.805699481865285,0.9872651524255899,0.121602787456446,3.2403491006933014,Aira,"uniform_do; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0021; n_nooutput=0; flip_rate_mentah=0.1216; real_qc (resmi, S2)"
+S5,S5-fixed_fis-tsukamoto-noise_uniform_do,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,0.8885017421602788,,,,,0.7823834196891192,0.989247311827957,0.10609756097560975,3.911990404777275,Aira,"uniform_do; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0021; n_nooutput=0; flip_rate_mentah=0.1061; real_qc (resmi, S2)"
+S5,S5-paper_fis-mamdani-noise_uniform_do,paper_fis-mamdani,mamdani,noise,287,0.18118466898954705,0.0975609756097561,,,,,0.025423728813559324,0.36904761904761907,0.11153846153846154,2.6209537875160156,Aira,"uniform_do; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0040; n_nooutput=235; flip_rate_mentah=0.0460; real_qc (resmi, S2)"
+S5,S5-paper_fis-sugeno-noise_uniform_do,paper_fis-sugeno,sugeno,noise,287,0.18118466898954705,0.0975609756097561,,,,,0.025423728813559324,0.36904761904761907,0.11346153846153846,2.7138001132930554,Aira,"uniform_do; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0033; n_nooutput=235; flip_rate_mentah=0.0463; real_qc (resmi, S2)"
+S5,S5-paper_fis-tsukamoto-noise_uniform_do,paper_fis-tsukamoto,tsukamoto,noise,287,0.18118466898954705,0.0975609756097561,,,,,0.025423728813559324,0.36904761904761907,0.13365384615384615,2.781177776218348,Aira,"uniform_do; 20 perturbasi D12 seed 42; pct_spike_ge20=0.0002; n_nooutput=235; flip_rate_mentah=0.0500; real_qc (resmi, S2)"
+S5,S5-fixed_fis-mamdani-mult0,fixed_fis-mamdani,mamdani,noise,287,1.0,1.0,,,,,,,0.15104529616724738,3.7701711111877736,Aira,"sweep lebar transisi mult=0; real_qc (resmi, S2)"
+S5,S5-fixed_fis-mamdani-mult0.5,fixed_fis-mamdani,mamdani,noise,287,1.0,0.9895470383275261,,,,,,,0.15,3.91073785167932,Aira,"sweep lebar transisi mult=0.5; real_qc (resmi, S2)"
+S5,S5-fixed_fis-mamdani-mult1,fixed_fis-mamdani,mamdani,noise,287,1.0,0.9860627177700348,,,,,,,0.14982578397212543,3.7386441890815,Aira,"sweep lebar transisi mult=1; real_qc (resmi, S2)"
+S5,S5-fixed_fis-mamdani-mult2,fixed_fis-mamdani,mamdani,noise,287,1.0,0.9686411149825784,,,,,,,0.14843205574912893,3.475092733841565,Aira,"sweep lebar transisi mult=2; real_qc (resmi, S2)"
+S5,S5-fixed_fis-mamdani-mult3,fixed_fis-mamdani,mamdani,noise,287,1.0,0.9686411149825784,,,,,,,0.14721254355400698,3.4810883448616337,Aira,"sweep lebar transisi mult=3; real_qc (resmi, S2)"
+S5,S5-fixed_fis-sugeno-mult0,fixed_fis-sugeno,sugeno,noise,287,1.0,1.0,,,,,,,0.15104529616724738,3.7761324041811846,Aira,"sweep lebar transisi mult=0; real_qc (resmi, S2)"
+S5,S5-fixed_fis-sugeno-mult0.5,fixed_fis-sugeno,sugeno,noise,287,1.0,1.0,,,,,,,0.15104529616724738,3.6797281518621463,Aira,"sweep lebar transisi mult=0.5; real_qc (resmi, S2)"
+S5,S5-fixed_fis-sugeno-mult1,fixed_fis-sugeno,sugeno,noise,287,1.0,1.0,,,,,,,0.15034843205574913,3.5442475320937317,Aira,"sweep lebar transisi mult=1; real_qc (resmi, S2)"
+S5,S5-fixed_fis-sugeno-mult2,fixed_fis-sugeno,sugeno,noise,287,1.0,0.9825783972125436,,,,,,,0.14616724738675957,3.372240657649022,Aira,"sweep lebar transisi mult=2; real_qc (resmi, S2)"
+S5,S5-fixed_fis-sugeno-mult3,fixed_fis-sugeno,sugeno,noise,287,1.0,0.8989547038327527,,,,,,,0.12055749128919861,3.2441988304845477,Aira,"sweep lebar transisi mult=3; real_qc (resmi, S2)"
+S5,S5-fixed_fis-tsukamoto-mult0,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,1.0,,,,,,,0.15104529616724738,3.7761324041811846,Aira,"sweep lebar transisi mult=0; real_qc (resmi, S2)"
+S5,S5-fixed_fis-tsukamoto-mult0.5,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,0.9651567944250871,,,,,,,0.14738675958188152,6.38957461052365,Aira,"sweep lebar transisi mult=0.5; real_qc (resmi, S2)"
+S5,S5-fixed_fis-tsukamoto-mult1,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,0.9094076655052264,,,,,,,0.1470383275261324,5.722958289774593,Aira,"sweep lebar transisi mult=1; real_qc (resmi, S2)"
+S5,S5-fixed_fis-tsukamoto-mult2,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,0.8954703832752613,,,,,,,0.1156794425087108,4.54369563662869,Aira,"sweep lebar transisi mult=2; real_qc (resmi, S2)"
+S5,S5-fixed_fis-tsukamoto-mult3,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,0.8885017421602788,,,,,,,0.10540069686411149,3.860562337819744,Aira,"sweep lebar transisi mult=3; real_qc (resmi, S2)"
+S5,S5-crisp-cuts-5_-5_-5,crisp,-,noise,287,1.0,,,,,,,,0.15104529616724738,,Aira,geser cut D7 -5/-5/-5 -> 20/45/70
+S5,S5-crisp-cuts+0_+0_+0,crisp,-,noise,287,1.0,,,,,,,,0.15104529616724738,,Aira,geser cut D7 +0/+0/+0 -> 25/50/75
+S5,S5-crisp-cuts+5_+5_+5,crisp,-,noise,287,1.0,,,,,,,,0.15104529616724738,,Aira,geser cut D7 +5/+5/+5 -> 30/55/80
+S5,S5-crisp-cuts-5_+0_+5,crisp,-,noise,287,1.0,,,,,,,,0.15104529616724738,,Aira,geser cut D7 -5/+0/+5 -> 20/50/80
+S5,S5-crisp-cuts+5_+0_-5,crisp,-,noise,287,1.0,,,,,,,,0.15104529616724738,,Aira,geser cut D7 +5/+0/-5 -> 30/50/70
+S5,S5-fixed_fis-mamdani-cuts-5_-5_-5,fixed_fis-mamdani,mamdani,noise,287,1.0,,,,,,,,0.1297909407665505,,Aira,geser cut D7 -5/-5/-5 -> 20/45/70
+S5,S5-fixed_fis-mamdani-cuts+0_+0_+0,fixed_fis-mamdani,mamdani,noise,287,1.0,,,,,,,,0.14721254355400698,,Aira,geser cut D7 +0/+0/+0 -> 25/50/75
+S5,S5-fixed_fis-mamdani-cuts+5_+5_+5,fixed_fis-mamdani,mamdani,noise,287,1.0,,,,,,,,0.14668989547038327,,Aira,geser cut D7 +5/+5/+5 -> 30/55/80
+S5,S5-fixed_fis-mamdani-cuts-5_+0_+5,fixed_fis-mamdani,mamdani,noise,287,1.0,,,,,,,,0.12421602787456446,,Aira,geser cut D7 -5/+0/+5 -> 20/50/80
+S5,S5-fixed_fis-mamdani-cuts+5_+0_-5,fixed_fis-mamdani,mamdani,noise,287,1.0,,,,,,,,0.14721254355400698,,Aira,geser cut D7 +5/+0/-5 -> 30/50/70
+S5,S5-fixed_fis-sugeno-cuts-5_-5_-5,fixed_fis-sugeno,sugeno,noise,287,1.0,,,,,,,,0.12264808362369338,,Aira,geser cut D7 -5/-5/-5 -> 20/45/70
+S5,S5-fixed_fis-sugeno-cuts+0_+0_+0,fixed_fis-sugeno,sugeno,noise,287,1.0,,,,,,,,0.12055749128919861,,Aira,geser cut D7 +0/+0/+0 -> 25/50/75
+S5,S5-fixed_fis-sugeno-cuts+5_+5_+5,fixed_fis-sugeno,sugeno,noise,287,1.0,,,,,,,,0.1524390243902439,,Aira,geser cut D7 +5/+5/+5 -> 30/55/80
+S5,S5-fixed_fis-sugeno-cuts-5_+0_+5,fixed_fis-sugeno,sugeno,noise,287,1.0,,,,,,,,0.12090592334494774,,Aira,geser cut D7 -5/+0/+5 -> 20/50/80
+S5,S5-fixed_fis-sugeno-cuts+5_+0_-5,fixed_fis-sugeno,sugeno,noise,287,1.0,,,,,,,,0.15278745644599304,,Aira,geser cut D7 +5/+0/-5 -> 30/50/70
+S5,S5-fixed_fis-tsukamoto-cuts-5_-5_-5,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,,,,,,,,0.1667247386759582,,Aira,geser cut D7 -5/-5/-5 -> 20/45/70
+S5,S5-fixed_fis-tsukamoto-cuts+0_+0_+0,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,,,,,,,,0.10540069686411149,,Aira,geser cut D7 +0/+0/+0 -> 25/50/75
+S5,S5-fixed_fis-tsukamoto-cuts+5_+5_+5,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,,,,,,,,0.12195121951219512,,Aira,geser cut D7 +5/+5/+5 -> 30/55/80
+S5,S5-fixed_fis-tsukamoto-cuts-5_+0_+5,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,,,,,,,,0.1318815331010453,,Aira,geser cut D7 -5/+0/+5 -> 20/50/80
+S5,S5-fixed_fis-tsukamoto-cuts+5_+0_-5,fixed_fis-tsukamoto,tsukamoto,noise,287,1.0,,,,,,,,0.12247386759581881,,Aira,geser cut D7 +5/+0/-5 -> 30/50/70
+S5,S5-paper_fis-mamdani-cuts-5_-5_-5,paper_fis-mamdani,mamdani,noise,287,0.18118466898954705,,,,,,,,0.12403846153846154,,Aira,geser cut D7 -5/-5/-5 -> 20/45/70
+S5,S5-paper_fis-mamdani-cuts+0_+0_+0,paper_fis-mamdani,mamdani,noise,287,0.18118466898954705,,,,,,,,0.10288461538461538,,Aira,geser cut D7 +0/+0/+0 -> 25/50/75
+S5,S5-paper_fis-mamdani-cuts+5_+5_+5,paper_fis-mamdani,mamdani,noise,287,0.18118466898954705,,,,,,,,0.13557692307692307,,Aira,geser cut D7 +5/+5/+5 -> 30/55/80
+S5,S5-paper_fis-mamdani-cuts-5_+0_+5,paper_fis-mamdani,mamdani,noise,287,0.18118466898954705,,,,,,,,0.11538461538461539,,Aira,geser cut D7 -5/+0/+5 -> 20/50/80
+S5,S5-paper_fis-mamdani-cuts+5_+0_-5,paper_fis-mamdani,mamdani,noise,287,0.18118466898954705,,,,,,,,0.10384615384615385,,Aira,geser cut D7 +5/+0/-5 -> 30/50/70
+S5,S5-paper_fis-sugeno-cuts-5_-5_-5,paper_fis-sugeno,sugeno,noise,287,0.18118466898954705,,,,,,,,0.12307692307692308,,Aira,geser cut D7 -5/-5/-5 -> 20/45/70
+S5,S5-paper_fis-sugeno-cuts+0_+0_+0,paper_fis-sugeno,sugeno,noise,287,0.18118466898954705,,,,,,,,0.11346153846153846,,Aira,geser cut D7 +0/+0/+0 -> 25/50/75
+S5,S5-paper_fis-sugeno-cuts+5_+5_+5,paper_fis-sugeno,sugeno,noise,287,0.18118466898954705,,,,,,,,0.1375,,Aira,geser cut D7 +5/+5/+5 -> 30/55/80
+S5,S5-paper_fis-sugeno-cuts-5_+0_+5,paper_fis-sugeno,sugeno,noise,287,0.18118466898954705,,,,,,,,0.1201923076923077,,Aira,geser cut D7 -5/+0/+5 -> 20/50/80
+S5,S5-paper_fis-sugeno-cuts+5_+0_-5,paper_fis-sugeno,sugeno,noise,287,0.18118466898954705,,,,,,,,0.11826923076923077,,Aira,geser cut D7 +5/+0/-5 -> 30/50/70
+S5,S5-paper_fis-tsukamoto-cuts-5_-5_-5,paper_fis-tsukamoto,tsukamoto,noise,287,0.18118466898954705,,,,,,,,0.19230769230769232,,Aira,geser cut D7 -5/-5/-5 -> 20/45/70
+S5,S5-paper_fis-tsukamoto-cuts+0_+0_+0,paper_fis-tsukamoto,tsukamoto,noise,287,0.18118466898954705,,,,,,,,0.12980769230769232,,Aira,geser cut D7 +0/+0/+0 -> 25/50/75
+S5,S5-paper_fis-tsukamoto-cuts+5_+5_+5,paper_fis-tsukamoto,tsukamoto,noise,287,0.18118466898954705,,,,,,,,0.13557692307692307,,Aira,geser cut D7 +5/+5/+5 -> 30/55/80
+S5,S5-paper_fis-tsukamoto-cuts-5_+0_+5,paper_fis-tsukamoto,tsukamoto,noise,287,0.18118466898954705,,,,,,,,0.1375,,Aira,geser cut D7 -5/+0/+5 -> 20/50/80
+S5,S5-paper_fis-tsukamoto-cuts+5_+0_-5,paper_fis-tsukamoto,tsukamoto,noise,287,0.18118466898954705,,,,,,,,0.11634615384615385,,Aira,geser cut D7 +5/+0/-5 -> 30/50/70
+S5,S5-sugeno@centroid-Mamdani,sugeno@centroid-Mamdani,sugeno,noise,287,1.0,0.8989547038327527,,,,,,,0.12038327526132404,3.239189484706629,Aira,varian sisi output D6; pembanding fixed_fis-sugeno; flip_base=0.1206
+S5,S5-tsukamoto@arah-dibalik,tsukamoto@arah-dibalik,tsukamoto,noise,287,1.0,0.6097560975609756,,,,,,,0.25226480836236936,5.6115202141803335,Aira,varian sisi output D6; pembanding fixed_fis-tsukamoto; flip_base=0.1054
+S5,S5-fixed_fis-mamdani-argmax_vs_threshold,fixed_fis-mamdani,mamdani,real_qc,287,0.9686411149825784,,,,,,,,,,Aira,class_argmax vs defuzzify->threshold: beda 3.14%
+S5,S5-fixed_fis-sugeno-argmax_vs_threshold,fixed_fis-sugeno,sugeno,real_qc,287,0.8989547038327527,,,,,,,,,,Aira,class_argmax vs defuzzify->threshold: beda 10.10%
+S5,S5-fixed_fis-tsukamoto-argmax_vs_threshold,fixed_fis-tsukamoto,tsukamoto,real_qc,287,0.8885017421602788,,,,,,,,,,Aira,class_argmax vs defuzzify->threshold: beda 11.15%
+S5,S5-fixed_fis-mamdani-argmax_vs_threshold_grid,fixed_fis-mamdani,mamdani,grid,194481,1.0,,,,,,,,,,Aira,grid D10 194.481 titik; argmax vs threshold beda 10.40%
+S5,S5-fixed_fis-sugeno-argmax_vs_threshold_grid,fixed_fis-sugeno,sugeno,grid,194481,1.0,,,,,,,,,,Aira,grid D10 194.481 titik; argmax vs threshold beda 5.55%
+S5,S5-fixed_fis-tsukamoto-argmax_vs_threshold_grid,fixed_fis-tsukamoto,tsukamoto,grid,194481,1.0,,,,,,,,,,Aira,grid D10 194.481 titik; argmax vs threshold beda 15.35%
