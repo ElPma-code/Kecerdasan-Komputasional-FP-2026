@@ -1,0 +1,664 @@
+{
+  "system": "paper_fis",
+  "source": "Santi dkk. (2026), J-TIT 13(1); MF Gambar 2-5, rules Tabel 2; sisi output Roadmap D6",
+  "classes": [
+    "Very Bad",
+    "Bad",
+    "Medium",
+    "Good"
+  ],
+  "features": [
+    "do",
+    "ph",
+    "temp",
+    "sal"
+  ],
+  "clip_to_universe": true,
+  "universe": {
+    "do": [
+      0.0,
+      14.0
+    ],
+    "ph": [
+      6.0,
+      10.0
+    ],
+    "temp": [
+      18.0,
+      40.0
+    ],
+    "sal": [
+      0.0,
+      40.0
+    ]
+  },
+  "membership_functions": {
+    "do": {
+      "Very Bad": [
+        null,
+        null,
+        2.0,
+        5.0
+      ],
+      "Bad": [
+        4.0,
+        5.0,
+        6.0,
+        8.0
+      ],
+      "Medium": [
+        7.0,
+        8.0,
+        9.0,
+        11.0
+      ],
+      "Good": [
+        10.0,
+        12.0,
+        null,
+        null
+      ]
+    },
+    "ph": {
+      "Very Bad": [
+        null,
+        null,
+        6.8,
+        7.0
+      ],
+      "Bad": [
+        6.8,
+        7.0,
+        7.4,
+        7.5
+      ],
+      "Medium": [
+        7.4,
+        7.5,
+        8.0,
+        8.5
+      ],
+      "Good": [
+        8.0,
+        8.5,
+        null,
+        null
+      ]
+    },
+    "temp": {
+      "Very Bad": [
+        null,
+        null,
+        18.0,
+        20.0
+      ],
+      "Bad": [
+        18.0,
+        20.0,
+        25.0,
+        28.0
+      ],
+      "Medium": [
+        25.0,
+        28.0,
+        32.0,
+        35.0
+      ],
+      "Good": [
+        32.0,
+        35.0,
+        null,
+        null
+      ]
+    },
+    "sal": {
+      "Very Bad": [
+        null,
+        null,
+        2.0,
+        5.0
+      ],
+      "Bad": [
+        4.0,
+        5.0,
+        10.0,
+        15.0
+      ],
+      "Medium": [
+        10.0,
+        15.0,
+        25.0,
+        30.0
+      ],
+      "Good": [
+        25.0,
+        30.0,
+        null,
+        null
+      ]
+    }
+  },
+  "rules": [
+    {
+      "do": "Good",
+      "ph": "Good",
+      "temp": "Good",
+      "sal": "Good",
+      "class": "Good"
+    },
+    {
+      "do": "Good",
+      "ph": "Good",
+      "temp": "Good",
+      "sal": "Medium",
+      "class": "Good"
+    },
+    {
+      "do": "Good",
+      "ph": "Good",
+      "temp": "Medium",
+      "sal": "Good",
+      "class": "Good"
+    },
+    {
+      "do": "Good",
+      "ph": "Good",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Medium"
+    },
+    {
+      "do": "Good",
+      "ph": "Good",
+      "temp": "Bad",
+      "sal": "Good",
+      "class": "Medium"
+    },
+    {
+      "do": "Good",
+      "ph": "Good",
+      "temp": "Bad",
+      "sal": "Medium",
+      "class": "Medium"
+    },
+    {
+      "do": "Good",
+      "ph": "Good",
+      "temp": "Very Bad",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Good",
+      "ph": "Medium",
+      "temp": "Good",
+      "sal": "Good",
+      "class": "Good"
+    },
+    {
+      "do": "Good",
+      "ph": "Medium",
+      "temp": "Good",
+      "sal": "Medium",
+      "class": "Good"
+    },
+    {
+      "do": "Good",
+      "ph": "Medium",
+      "temp": "Medium",
+      "sal": "Good",
+      "class": "Medium"
+    },
+    {
+      "do": "Good",
+      "ph": "Medium",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Medium"
+    },
+    {
+      "do": "Good",
+      "ph": "Medium",
+      "temp": "Bad",
+      "sal": "Good",
+      "class": "Bad"
+    },
+    {
+      "do": "Good",
+      "ph": "Medium",
+      "temp": "Bad",
+      "sal": "Medium",
+      "class": "Medium"
+    },
+    {
+      "do": "Good",
+      "ph": "Bad",
+      "temp": "Medium",
+      "sal": "Good",
+      "class": "Bad"
+    },
+    {
+      "do": "Good",
+      "ph": "Bad",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Good",
+      "ph": "Bad",
+      "temp": "Very Bad",
+      "sal": "Good",
+      "class": "Bad"
+    },
+    {
+      "do": "Good",
+      "ph": "Bad",
+      "temp": "Very Bad",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Good",
+      "ph": "Very Bad",
+      "temp": "Very Bad",
+      "sal": "Good",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Good",
+      "ph": "Very Bad",
+      "temp": "Very Bad",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Medium",
+      "ph": "Good",
+      "temp": "Good",
+      "sal": "Good",
+      "class": "Good"
+    },
+    {
+      "do": "Medium",
+      "ph": "Good",
+      "temp": "Good",
+      "sal": "Medium",
+      "class": "Medium"
+    },
+    {
+      "do": "Medium",
+      "ph": "Good",
+      "temp": "Medium",
+      "sal": "Good",
+      "class": "Medium"
+    },
+    {
+      "do": "Medium",
+      "ph": "Good",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Medium"
+    },
+    {
+      "do": "Medium",
+      "ph": "Good",
+      "temp": "Bad",
+      "sal": "Good",
+      "class": "Bad"
+    },
+    {
+      "do": "Medium",
+      "ph": "Good",
+      "temp": "Bad",
+      "sal": "Medium",
+      "class": "Medium"
+    },
+    {
+      "do": "Medium",
+      "ph": "Medium",
+      "temp": "Good",
+      "sal": "Good",
+      "class": "Medium"
+    },
+    {
+      "do": "Medium",
+      "ph": "Medium",
+      "temp": "Good",
+      "sal": "Medium",
+      "class": "Medium"
+    },
+    {
+      "do": "Medium",
+      "ph": "Medium",
+      "temp": "Medium",
+      "sal": "Good",
+      "class": "Medium"
+    },
+    {
+      "do": "Medium",
+      "ph": "Medium",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Medium"
+    },
+    {
+      "do": "Medium",
+      "ph": "Medium",
+      "temp": "Bad",
+      "sal": "Good",
+      "class": "Medium"
+    },
+    {
+      "do": "Medium",
+      "ph": "Medium",
+      "temp": "Bad",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Medium",
+      "ph": "Bad",
+      "temp": "Good",
+      "sal": "Good",
+      "class": "Medium"
+    },
+    {
+      "do": "Medium",
+      "ph": "Bad",
+      "temp": "Good",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Medium",
+      "ph": "Bad",
+      "temp": "Medium",
+      "sal": "Good",
+      "class": "Bad"
+    },
+    {
+      "do": "Medium",
+      "ph": "Bad",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Medium",
+      "ph": "Bad",
+      "temp": "Bad",
+      "sal": "Good",
+      "class": "Bad"
+    },
+    {
+      "do": "Medium",
+      "ph": "Bad",
+      "temp": "Bad",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Medium",
+      "ph": "Very Bad",
+      "temp": "Very Bad",
+      "sal": "Good",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Medium",
+      "ph": "Very Bad",
+      "temp": "Very Bad",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Good",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Medium",
+      "temp": "Good",
+      "sal": "Good",
+      "class": "Medium"
+    },
+    {
+      "do": "Bad",
+      "ph": "Medium",
+      "temp": "Good",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Medium",
+      "temp": "Medium",
+      "sal": "Good",
+      "class": "Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Medium",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Medium",
+      "temp": "Bad",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Medium",
+      "temp": "Very Bad",
+      "sal": "Good",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Medium",
+      "temp": "Very Bad",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Bad",
+      "temp": "Good",
+      "sal": "Good",
+      "class": "Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Bad",
+      "temp": "Good",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Bad",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Bad",
+      "temp": "Bad",
+      "sal": "Good",
+      "class": "Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Bad",
+      "temp": "Bad",
+      "sal": "Medium",
+      "class": "Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Very Bad",
+      "temp": "Very Bad",
+      "sal": "Good",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Bad",
+      "ph": "Very Bad",
+      "temp": "Very Bad",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Medium",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Bad",
+      "temp": "Good",
+      "sal": "Good",
+      "class": "Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Bad",
+      "temp": "Good",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Bad",
+      "temp": "Medium",
+      "sal": "Good",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Bad",
+      "temp": "Bad",
+      "sal": "Good",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Bad",
+      "temp": "Bad",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Very Bad",
+      "temp": "Good",
+      "sal": "Good",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Very Bad",
+      "temp": "Good",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Very Bad",
+      "temp": "Medium",
+      "sal": "Good",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Very Bad",
+      "temp": "Medium",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Very Bad",
+      "temp": "Bad",
+      "sal": "Good",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Very Bad",
+      "temp": "Bad",
+      "sal": "Medium",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Very Bad",
+      "temp": "Very Bad",
+      "sal": "Good",
+      "class": "Very Bad"
+    },
+    {
+      "do": "Very Bad",
+      "ph": "Very Bad",
+      "temp": "Very Bad",
+      "sal": "Medium",
+      "class": "Very Bad"
+    }
+  ],
+  "output": {
+    "universe": [
+      0,
+      100,
+      0.5
+    ],
+    "mamdani_sets": {
+      "Very Bad": [
+        0,
+        0,
+        20,
+        30
+      ],
+      "Bad": [
+        20,
+        30,
+        45,
+        55
+      ],
+      "Medium": [
+        45,
+        55,
+        70,
+        80
+      ],
+      "Good": [
+        70,
+        80,
+        100,
+        100
+      ]
+    },
+    "sugeno_z": [
+      12.5,
+      37.5,
+      62.5,
+      87.5
+    ],
+    "tsukamoto": "VB z=25-12.5a; Bad z=50-12.5a; Medium z=50+12.5a; Good z=75+12.5a",
+    "cuts": [
+      25.0,
+      50.0,
+      75.0
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+no,urutan,metode,do,ph,temp,sal,paper_ref_label,paper_score,paper_pred,label_d3,index,pred,status
+1,tercetak,mamdani,1.0,6.2,2.0,16.0,very bad,6.67,very bad,Very Bad,12.54,Very Bad,cocok
+2,tercetak,mamdani,0.5,8.0,25.0,28.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+3,tercetak,mamdani,7.0,6.0,15.0,25.0,very bad,25.64,bad,Very Bad,13.66,Very Bad,kelas lain
+4,tercetak,mamdani,3.0,7.5,10.0,17.0,very bad,23.74,very bad,Very Bad,,NoOutput,tanpa output
+5,tercetak,mamdani,6.0,7.8,0.5,27.0,very bad,36.85,bad,Very Bad,13.43,Very Bad,kelas lain
+6,tercetak,mamdani,2.0,6.3,1.0,18.0,very bad,6.67,very bad,Very Bad,12.54,Very Bad,cocok
+7,tercetak,mamdani,8.0,2.8,20.0,20.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+8,tercetak,mamdani,4.0,7.0,10.0,22.0,bad,30.46,bad,Very Bad,,NoOutput,tanpa output
+9,tercetak,mamdani,5.0,7.8,20.0,30.0,bad,49.15,bad,Very Bad,,NoOutput,tanpa output
+10,tercetak,mamdani,8.0,7.2,20.0,28.0,bad,35.0,bad,Very Bad,37.5,Bad,cocok
+11,tercetak,mamdani,7.0,7.5,25.0,20.0,bad,7.0,very bad,Bad,37.5,Bad,kelas lain
+12,tercetak,mamdani,8.5,8.0,7.0,29.0,bad,39.86,bad,Very Bad,,NoOutput,tanpa output
+13,tercetak,mamdani,6.0,6.9,12.0,25.0,bad,35.0,bad,Very Bad,13.66,Very Bad,kelas lain
+14,tercetak,mamdani,3.8,7.1,11.0,24.0,bad,35.0,bad,Very Bad,,NoOutput,tanpa output
+15,tercetak,mamdani,7.5,7.8,20.0,29.0,medium,51.53,medium,Very Bad,55.25,Medium,cocok
+1,tercetak,sugeno,1.0,6.2,2.0,16.0,very bad,6.67,very bad,Very Bad,12.5,Very Bad,cocok
+2,tercetak,sugeno,0.5,8.0,25.0,28.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+3,tercetak,sugeno,7.0,6.0,15.0,25.0,very bad,25.64,bad,Very Bad,12.5,Very Bad,kelas lain
+4,tercetak,sugeno,3.0,7.5,10.0,17.0,very bad,23.74,very bad,Very Bad,,NoOutput,tanpa output
+5,tercetak,sugeno,6.0,7.8,0.5,27.0,very bad,36.85,bad,Very Bad,12.5,Very Bad,kelas lain
+6,tercetak,sugeno,2.0,6.3,1.0,18.0,very bad,6.67,very bad,Very Bad,12.5,Very Bad,cocok
+7,tercetak,sugeno,8.0,2.8,20.0,20.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+8,tercetak,sugeno,4.0,7.0,10.0,22.0,bad,30.46,bad,Very Bad,,NoOutput,tanpa output
+9,tercetak,sugeno,5.0,7.8,20.0,30.0,bad,49.15,bad,Very Bad,,NoOutput,tanpa output
+10,tercetak,sugeno,8.0,7.2,20.0,28.0,bad,35.0,bad,Very Bad,37.5,Bad,cocok
+11,tercetak,sugeno,7.0,7.5,25.0,20.0,bad,7.0,very bad,Bad,37.5,Bad,kelas lain
+12,tercetak,sugeno,8.5,8.0,7.0,29.0,bad,39.86,bad,Very Bad,,NoOutput,tanpa output
+13,tercetak,sugeno,6.0,6.9,12.0,25.0,bad,35.0,bad,Very Bad,12.5,Very Bad,kelas lain
+14,tercetak,sugeno,3.8,7.1,11.0,24.0,bad,35.0,bad,Very Bad,,NoOutput,tanpa output
+15,tercetak,sugeno,7.5,7.8,20.0,29.0,medium,51.53,medium,Very Bad,51.39,Medium,cocok
+1,tercetak,tsukamoto,1.0,6.2,2.0,16.0,very bad,6.67,very bad,Very Bad,12.5,Very Bad,cocok
+2,tercetak,tsukamoto,0.5,8.0,25.0,28.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+3,tercetak,tsukamoto,7.0,6.0,15.0,25.0,very bad,25.64,bad,Very Bad,18.75,Very Bad,kelas lain
+4,tercetak,tsukamoto,3.0,7.5,10.0,17.0,very bad,23.74,very bad,Very Bad,,NoOutput,tanpa output
+5,tercetak,tsukamoto,6.0,7.8,0.5,27.0,very bad,36.85,bad,Very Bad,18.5,Very Bad,kelas lain
+6,tercetak,tsukamoto,2.0,6.3,1.0,18.0,very bad,6.67,very bad,Very Bad,12.5,Very Bad,cocok
+7,tercetak,tsukamoto,8.0,2.8,20.0,20.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+8,tercetak,tsukamoto,4.0,7.0,10.0,22.0,bad,30.46,bad,Very Bad,,NoOutput,tanpa output
+9,tercetak,tsukamoto,5.0,7.8,20.0,30.0,bad,49.15,bad,Very Bad,,NoOutput,tanpa output
+10,tercetak,tsukamoto,8.0,7.2,20.0,28.0,bad,35.0,bad,Very Bad,43.5,Bad,cocok
+11,tercetak,tsukamoto,7.0,7.5,25.0,20.0,bad,7.0,very bad,Bad,43.75,Bad,kelas lain
+12,tercetak,tsukamoto,8.5,8.0,7.0,29.0,bad,39.86,bad,Very Bad,,NoOutput,tanpa output
+13,tercetak,tsukamoto,6.0,6.9,12.0,25.0,bad,35.0,bad,Very Bad,18.75,Very Bad,kelas lain
+14,tercetak,tsukamoto,3.8,7.1,11.0,24.0,bad,35.0,bad,Very Bad,,NoOutput,tanpa output
+15,tercetak,tsukamoto,7.5,7.8,20.0,29.0,medium,51.53,medium,Very Bad,52.36,Medium,cocok
+1,ditukar,mamdani,1.0,6.2,16.0,2.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+2,ditukar,mamdani,0.5,8.0,28.0,25.0,very bad,6.67,very bad,Very Bad,12.54,Very Bad,cocok
+3,ditukar,mamdani,7.0,6.0,25.0,15.0,very bad,25.64,bad,Very Bad,,NoOutput,tanpa output
+4,ditukar,mamdani,3.0,7.5,17.0,10.0,very bad,23.74,very bad,Very Bad,,NoOutput,tanpa output
+5,ditukar,mamdani,6.0,7.8,27.0,0.5,very bad,36.85,bad,Very Bad,,NoOutput,tanpa output
+6,ditukar,mamdani,2.0,6.3,18.0,1.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+7,ditukar,mamdani,8.0,2.8,20.0,20.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+8,ditukar,mamdani,4.0,7.0,22.0,10.0,bad,30.46,bad,Very Bad,,NoOutput,tanpa output
+9,ditukar,mamdani,5.0,7.8,30.0,20.0,bad,49.15,bad,Good,37.5,Bad,cocok
+10,ditukar,mamdani,8.0,7.2,28.0,20.0,bad,35.0,bad,Medium,37.5,Bad,cocok
+11,ditukar,mamdani,7.0,7.5,20.0,25.0,bad,7.0,very bad,Very Bad,37.5,Bad,kelas lain
+12,ditukar,mamdani,8.5,8.0,29.0,7.0,bad,39.86,bad,Bad,,NoOutput,tanpa output
+13,ditukar,mamdani,6.0,6.9,25.0,12.0,bad,35.0,bad,Very Bad,37.5,Bad,cocok
+14,ditukar,mamdani,3.8,7.1,24.0,11.0,bad,35.0,bad,Bad,14.38,Very Bad,kelas lain
+15,ditukar,mamdani,7.5,7.8,29.0,20.0,medium,51.53,medium,Good,54.04,Medium,cocok
+1,ditukar,sugeno,1.0,6.2,16.0,2.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+2,ditukar,sugeno,0.5,8.0,28.0,25.0,very bad,6.67,very bad,Very Bad,12.5,Very Bad,cocok
+3,ditukar,sugeno,7.0,6.0,25.0,15.0,very bad,25.64,bad,Very Bad,,NoOutput,tanpa output
+4,ditukar,sugeno,3.0,7.5,17.0,10.0,very bad,23.74,very bad,Very Bad,,NoOutput,tanpa output
+5,ditukar,sugeno,6.0,7.8,27.0,0.5,very bad,36.85,bad,Very Bad,,NoOutput,tanpa output
+6,ditukar,sugeno,2.0,6.3,18.0,1.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+7,ditukar,sugeno,8.0,2.8,20.0,20.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+8,ditukar,sugeno,4.0,7.0,22.0,10.0,bad,30.46,bad,Very Bad,,NoOutput,tanpa output
+9,ditukar,sugeno,5.0,7.8,30.0,20.0,bad,49.15,bad,Good,37.5,Bad,cocok
+10,ditukar,sugeno,8.0,7.2,28.0,20.0,bad,35.0,bad,Medium,37.5,Bad,cocok
+11,ditukar,sugeno,7.0,7.5,20.0,25.0,bad,7.0,very bad,Very Bad,37.5,Bad,kelas lain
+12,ditukar,sugeno,8.5,8.0,29.0,7.0,bad,39.86,bad,Bad,,NoOutput,tanpa output
+13,ditukar,sugeno,6.0,6.9,25.0,12.0,bad,35.0,bad,Very Bad,37.5,Bad,cocok
+14,ditukar,sugeno,3.8,7.1,24.0,11.0,bad,35.0,bad,Bad,12.5,Very Bad,kelas lain
+15,ditukar,sugeno,7.5,7.8,29.0,20.0,medium,51.53,medium,Good,54.17,Medium,cocok
+1,ditukar,tsukamoto,1.0,6.2,16.0,2.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+2,ditukar,tsukamoto,0.5,8.0,28.0,25.0,very bad,6.67,very bad,Very Bad,12.5,Very Bad,cocok
+3,ditukar,tsukamoto,7.0,6.0,25.0,15.0,very bad,25.64,bad,Very Bad,,NoOutput,tanpa output
+4,ditukar,tsukamoto,3.0,7.5,17.0,10.0,very bad,23.74,very bad,Very Bad,,NoOutput,tanpa output
+5,ditukar,tsukamoto,6.0,7.8,27.0,0.5,very bad,36.85,bad,Very Bad,,NoOutput,tanpa output
+6,ditukar,tsukamoto,2.0,6.3,18.0,1.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+7,ditukar,tsukamoto,8.0,2.8,20.0,20.0,very bad,6.67,very bad,Very Bad,,NoOutput,tanpa output
+8,ditukar,tsukamoto,4.0,7.0,22.0,10.0,bad,30.46,bad,Very Bad,,NoOutput,tanpa output
+9,ditukar,tsukamoto,5.0,7.8,30.0,20.0,bad,49.15,bad,Good,37.5,Bad,cocok
+10,ditukar,tsukamoto,8.0,7.2,28.0,20.0,bad,35.0,bad,Medium,37.5,Bad,cocok
+11,ditukar,tsukamoto,7.0,7.5,20.0,25.0,bad,7.0,very bad,Very Bad,43.75,Bad,kelas lain
+12,ditukar,tsukamoto,8.5,8.0,29.0,7.0,bad,39.86,bad,Bad,,NoOutput,tanpa output
+13,ditukar,tsukamoto,6.0,6.9,25.0,12.0,bad,35.0,bad,Very Bad,45.0,Bad,cocok
+14,ditukar,tsukamoto,3.8,7.1,24.0,11.0,bad,35.0,bad,Bad,22.5,Very Bad,kelas lain
+15,ditukar,tsukamoto,7.5,7.8,29.0,20.0,medium,51.53,medium,Good,53.12,Medium,cocok

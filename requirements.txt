@@ -1,0 +1,10 @@
+# Versi yang dipakai saat notebook S1 dijalankan (Python 3.14.3).
+# numpy 2.4 dan pandas 3.0 butuh Python >= 3.11.
+numpy==2.4.4
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.9.0
+matplotlib==3.10.8
+
+# Menjalankan notebook
+ipykernel
