@@ -1,0 +1,5 @@
+scenario,experiment_id,system,method,data,n,coverage,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,ci_low,ci_high,flip_rate,mean_abs_delta_index,owner,notes
+S2,S2-crisp-raw,crisp,-,real_raw,994,1.0,,,,,,,,,,Toriq,"label D3 tanpa QC, salinitas 0 apa adanya: Very Bad 857, Bad 137"
+S2,S2-crisp-paper-preproc,crisp,-,real_raw,994,1.0,,,,,,,,,,Toriq,"preprocessing ala paper (interpolasi 627 salinitas 0 lintas sesi, tanpa QC): Very Bad 724, Bad 264, Medium 6"
+S2,S2-crisp-qc,crisp,-,real_qc,287,0.2887,,,,,,,,,,Toriq,"QC D2 (ok 287, imputed 0, sal_missing 554, rejected_implausible 153, rejected_stuck 0); 6 sesi; Very Bad 150, Bad 137"
+S2,S2-crisp-salmissing-upper,crisp,-,real_raw,554,,,,,,,,,,,Toriq,"bahan T2: batas atas worst-case 3 parameter (tanpa salinitas): Very Bad 421, Bad 127, Medium 6"
