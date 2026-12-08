@@ -3,7 +3,7 @@
 Pemilik: Arfy. Sumber:
 - MF   : Gambar 2-5 paper, dibaca sebagai trapesium (Roadmap §8 D8).
 - Rules: Tabel 2 paper, 68 aturan, disalin apa adanya (urutan sama dengan paper).
-- Sisi output: Roadmap §8 D6 (sama dengan FIS diperbaiki, karena paper tidak mempublikasikannya).
+- Sisi output: Roadmap §8 D6, diimpor dari src/fis_fixed.py (paper tidak mempublikasikannya).
 
 Input di-clip ke semesta yang digambar (meniru scikit-fuzzy) supaya perilaku paper tereproduksi.
 Ini HANYA untuk FIS paper; FIS diperbaiki tidak boleh clip (lihat Roadmap §7.4).
@@ -107,30 +107,19 @@ RULES_PAPER = np.array([[_L[t] for t in line.split()] for line in _TABLE2.strip(
 assert RULES_PAPER.shape == (68, 5)
 
 # ---------------------------------------------------------------------------
-# D6: sisi output (SEMENTARA disalin dari template Roadmap §7.3).
-# TODO: setelah src/fis_fixed.py (Elyne) di-push, ganti jadi import dari sana
-#       supaya sisi output FIS paper dan FIS diperbaiki dijamin identik.
+# D6: sisi output diimpor dari FIS diperbaiki (src/fis_fixed.py, Elyne), supaya
+# FIS paper dan FIS diperbaiki dijamin memakai sisi output yang identik.
 # ---------------------------------------------------------------------------
+from .fis_fixed import CUTS, MAMDANI_SETS, OUT_SETS, SUGENO_Z, TSUKAMOTO, UNIVERSE as OUT_UNIVERSE, Z, tsukamoto_z  # noqa: E402
+
+
 def trap(z, a, b, c, d):
-    """Trapesium (a, b, c, d); a = b = -inf atau c = d = inf berarti bahu."""
+    """Trapesium input (a, b, c, d); a = b = -inf atau c = d = inf berarti bahu (MF paper D8)."""
     z = np.asarray(z, float)
     with np.errstate(invalid='ignore', divide='ignore'):
         left = np.ones_like(z) if b <= a or np.isinf(a) else (z - a) / (b - a)
         right = np.ones_like(z) if d <= c or np.isinf(d) else (d - z) / (d - c)
     return np.clip(np.minimum(left, right), 0, 1)
-
-
-Z = np.arange(0, 100.5, 0.5)
-OUT_SETS = np.stack([trap(Z, 0, 0, 20, 30), trap(Z, 20, 30, 45, 55),
-                     trap(Z, 45, 55, 70, 80), trap(Z, 70, 80, 100, 100)])
-SUGENO_Z = np.array([12.5, 37.5, 62.5, 87.5])
-CUTS = np.array([25.0, 50.0, 75.0])
-
-
-def tsukamoto_z(cls, alpha):
-    """z = mu^-1(alpha). alpha = 1 -> titik tengah kelas; VB & Bad turun, Medium & Good naik."""
-    return np.select([cls == VB, cls == B, cls == M],
-                     [25 - 12.5 * alpha, 50 - 12.5 * alpha, 50 + 12.5 * alpha], 75 + 12.5 * alpha)
 
 
 # ---------------------------------------------------------------------------
@@ -220,12 +209,13 @@ def to_json(path=None):
                                  for v, mfs in MF_PAPER.items()},
         'rules': [{**{f: CL[r[i]] for i, f in enumerate(FEAT)}, 'class': CL[r[4]]} for r in RULES_PAPER],
         'output': {
-            'universe': [0, 100, 0.5],
-            'mamdani_sets': {'Very Bad': [0, 0, 20, 30], 'Bad': [20, 30, 45, 55],
-                             'Medium': [45, 55, 70, 80], 'Good': [70, 80, 100, 100]},
-            'sugeno_z': SUGENO_Z.tolist(),
-            'tsukamoto': 'VB z=25-12.5a; Bad z=50-12.5a; Medium z=50+12.5a; Good z=75+12.5a',
-            'cuts': CUTS.tolist(),
+            'source': 'src/fis_fixed.py (D6)',
+            'universe': list(OUT_UNIVERSE),
+            'mamdani_sets': {CL[k]: np.asarray(MAMDANI_SETS[k], float).tolist() for k in range(4)},
+            'sugeno_z': np.asarray(SUGENO_Z, float).tolist(),
+            'tsukamoto_a_b': {CL[k]: np.asarray(TSUKAMOTO[k], float).tolist() for k in range(4)},
+            'tsukamoto_formula': 'z = a + b * alpha',
+            'cuts': np.asarray(CUTS, float).tolist(),
         },
     }
     if path is not None:
