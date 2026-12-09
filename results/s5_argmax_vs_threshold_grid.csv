@@ -1,0 +1,4 @@
+system,data,n,beda_%,nooutput_%
+fixed_fis-mamdani,grid,194481,10.397930903275899,0.0
+fixed_fis-sugeno,grid,194481,5.547585625331009,0.0
+fixed_fis-tsukamoto,grid,194481,15.347514667242558,0.0
