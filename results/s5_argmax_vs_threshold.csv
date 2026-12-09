@@ -1,0 +1,4 @@
+system,data,n,beda_%,agreement
+fixed_fis-mamdani,real_qc,287,3.1358885017421567,0.9686411149825784
+fixed_fis-sugeno,real_qc,287,10.104529616724733,0.8989547038327527
+fixed_fis-tsukamoto,real_qc,287,11.149825783972123,0.8885017421602788
