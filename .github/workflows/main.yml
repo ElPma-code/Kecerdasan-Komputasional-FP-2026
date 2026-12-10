@@ -1,0 +1,31 @@
+name: Auto Merge to Main
+
+on:
+  push:
+    branches-ignore:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  merge-to-main:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configure Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Merge pushed branch into main
+        run: |
+          SOURCE_BRANCH="${GITHUB_REF#refs/heads/}"
+          git checkout main
+          git pull origin main
+          git merge --no-ff "origin/${SOURCE_BRANCH}" -m "chore: auto-merge ${SOURCE_BRANCH} into main"
+          git push origin main
